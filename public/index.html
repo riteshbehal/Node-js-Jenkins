@@ -3,23 +3,46 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Node.js SPA Project</title>
+    <title>cloudfreeks | Node.js Deployment Hub</title>
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <div id="app">
-        <div id="scrolling-text">
-            <p>Congratulations on your Node.js project!</p>
-        </div>
-        <div id="image-container"></div>
-        <img src="/images/jenkins-project.png" alt="Node.js logo (fallback)" onerror="this.style.display='none'; console.error('Fallback image failed to load');">
-        <p id="debug-info"></p>
+    <div id="scrolling-text">
+        <p>Welcome to cloudfreeks — Scalable Cloud Infrastructure &bull; DevOps Automation &bull; CI/CD Pipelines &bull; Node.js Application Deployed Successfully!</p>
     </div>
-    <script src="/imageDisplay.js"></script>
+
+    <main id="app">
+        <header class="brand-name">cloudfreeks</header>
+        <h1>Congratulations on your <span>Node.js</span> deployment!</h1>
+        <p class="subtitle">
+            Powering modern teams with resilient cloud architecture, automated CI/CD workflows, and zero-downtime deployments.
+        </p>
+
+        <section class="features">
+            <div class="card">
+                <h3>Cloud Architecture</h3>
+                <p>High-availability systems built for speed, security, and effortless scaling.</p>
+            </div>
+            <div class="card">
+                <h3>CI/CD Automation</h3>
+                <p>Streamlined pipelines that take your code from commit to production in minutes.</p>
+            </div>
+            <div class="card">
+                <h3>24/7 Observability</h3>
+                <p>Real-time monitoring and proactive optimization for mission-critical apps.</p>
+            </div>
+        </section>
+
+        <footer class="status-bar">
+            <span class="status-dot"></span>
+            <p id="debug-info">Loading environment...</p>
+        </footer>
+    </main>
+
     <script>
         document.addEventListener('DOMContentLoaded', () => {
             const debugInfo = document.getElementById('debug-info');
-            debugInfo.textContent = `Your URL: ${window.location.origin}`;
+            debugInfo.textContent = `Active Endpoint: ${window.location.origin}`;
         });
     </script>
 </body>
